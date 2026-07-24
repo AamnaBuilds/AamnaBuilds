@@ -1,57 +1,56 @@
-# Hi 👋 I'm Aamna
+# Hi 👋, I'm Aamna
 
-### 🚀 AI Builder • Prompt Engineer • Future Founder
+### 🚀 AI Builder • Prompt Engineer • Future Startup Founder
 
-I build AI-powered products, intelligent workflows, and automation systems designed to solve real business problems.
-
----
-
-## 🏢 Building
-
-🧠 Future AI Startup (VyraLabs)
+I build AI-powered products, intelligent workflows, and automation systems that solve real-world business problems.
 
 ---
 
-## 🔬 Current Focus
+## 🎯 Vision
 
-• AI Product Development
-• Prompt Engineering
-• AI Automation
-• Python
-• SaaS Development
+I'm on a journey to build an AI startup that creates practical software for businesses and people around the world.
 
 ---
 
-## 🛠 AI Stack
+## 🌱 Currently Learning
 
-• ChatGPT
-• Claude
-• Gemini
-• Kimi
-• Base44
-• n8n
-• GitHub
-• Python
-• Supabase
+- Prompt Engineering
+- Python
+- AI Automation
+- Git & GitHub
 
 ---
 
-## 🎯 Mission
+## 🛠️ AI & Development Stack
 
-Build AI products that save businesses time, reduce repetitive work, and help teams make better decisions.
+- ChatGPT
+- Claude
+- Gemini
+- Kimi
+- GitHub
+- Python
+- Base44
+- n8n
+- Supabase
 
 ---
 
 ## 🚧 Current Projects
 
-🚀 Prompt Engineering
-
-🤖 AI Project Manager (Coming Soon)
-
-🧑‍💻 AI Developer (Coming Soon)
-
-📊 AI Research Assistant (Coming Soon)
+- Prompt Engineering
+- AI Projects (Coming Soon)
+- AI Project Manager (Coming Soon)
+- AI Developer (Coming Soon)
 
 ---
 
-> "Building the future, one AI product at a time."
+## 💡 Long-Term Goal
+
+Build AI products that save businesses time, automate repetitive work, and solve meaningful problems.
+
+---
+
+> "Build useful things. Learn continuously. Improve every day."
+
+
+
