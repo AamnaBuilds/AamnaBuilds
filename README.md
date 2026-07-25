@@ -1,7 +1,3 @@
-<p align="center">
-...
-</p>
-
 ...# Hi 👋, I'm Aamna
 
 ### 🚀 AI Builder • Prompt Engineer • Future Startup Founder
