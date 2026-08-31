@@ -15,7 +15,6 @@ I'm on a journey to build an AI startup that creates practical software for busi
 ## 🌱 Currently Learning
 
 - Prompt Engineering
-- Python
 - AI Automation
 - Git & GitHub
 
@@ -28,7 +27,6 @@ I'm on a journey to build an AI startup that creates practical software for busi
 - Gemini
 - Kimi
 - GitHub
-- Python
 - Base44
 - n8n
 - Supabase
